@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body{
+    max-width: 1110px;
+    width: 100%;
+    background: #2C2F35;
+}
